@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bake and Wake - One-Page Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+
+    <header class="bg-white sticky top-0 shadow-lg z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center">
+
+
+            <div class="text-3xl font-bold brand-color mb-3 md:mb-0">
+                Bake and Wake <span class="text-xl font-normal text-gray-500">| Balangoda, Srilanka , 70100</span>
+            </div>
+
+
+            <nav>
+                <ul class="flex space-x-4">
+                    <li><a href="#home" class="text-gray-900 hover:brand-color hover:underline px-3 py-2 rounded-lg transition-colors font-medium">Home</a></li>
+                    <li><a href="#products" class="text-gray-900 hover:brand-color hover:underline px-3 py-2 rounded-lg transition-colors font-medium">Products</a></li>
+                    <li><a href="#contact" class="text-gray-900 hover:brand-color hover:underline px-3 py-2 rounded-lg transition-colors font-medium">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+
+
+        <section id="home" class="section-padding py-16 content-card p-6 md:p-10 rounded-xl bg-white shadow-lg mb-12">
+            <h2 class="text-5xl font-extrabold mb-8 brand-color">Welcome to Bake and Wake!</h2>
+
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+
+                <div class="w-full">
+
+                    <img src="Images/interior.jpg" alt="Cozy and inviting interior of the Bake and Wake bakery" class="w-full h-80 object-cover rounded-xl shadow-md">
+                </div>
+
+                <div>
+                    <h3 class="text-3xl font-semibold mb-4 text-gray-800">The Taste of Tradition</h3>
+                    <p class="text-lg text-gray-700 mb-4">
+                        At Bake and Wake, we believe the day starts best with the aroma of fresh-baked goods. We blend time-honored
+                        European techniques with the finest, sustainably sourced local ingredients. Every loaf, cake, and cookie is crafted
+                        to bring warmth and genuine flavor to your morning or afternoon treat.
+                    </p>
+                    <p class="text-md text-gray-500">
+                        Come and experience the comfort of artisanal baking, where quality is our most cherished ingredient.
+                    </p>
+                    <a href="#products" class="inline-block mt-8 px-6 py-3 brand-bg text-white font-semibold rounded-full shadow-md transition-shadow duration-300 hover:shadow-lg">
+                        Explore Our Menu
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="products" class="section-padding py-16 content-card p-6 md:p-10 rounded-xl bg-white shadow-lg mb-12">
+            <h2 class="text-5xl font-extrabold mb-4 brand-color">Our Delicious Offerings</h2>
+
+            <p class="text-lg text-gray-700 mb-12 max-w-3xl">
+                From flaky pastries to hearty breads and celebratory cakes, our menu is designed to satisfy every craving. We bake in small batches daily to ensure peak freshness and flavor.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+
+                <article class="p-6 border border-gray-100 rounded-xl bg-gray-50 hover:shadow-xl transition-shadow duration-300">
+                    <img src="Images/Sourdough.jpg" alt="A freshly baked, rustic sourdough loaf with a golden crust" class="w-full h-48 object-cover rounded-xl">
+                    <h4 class="text-2xl font-semibold mt-6 mb-3 brand-color">Artisan Bread</h4>
+                    <p class="text-gray-700 text-sm">
+                        Our signature sourdough is naturally leavened and fermented for over 24 hours, giving it a complex, tangy flavor and a perfect airy crumb. Try our classic country loaf or specialty seeded breads.
+                    </p>
+                </article>
+
+
+                <article class="p-6 border border-gray-100 rounded-xl bg-gray-50 hover:shadow-xl transition-shadow duration-300">
+                    <img src="Images/Cakes.jpg" alt="A beautifully decorated layer cake with light frosting and berries" class="w-full h-48 object-cover rounded-xl">
+                    <h4 class="text-2xl font-semibold mt-6 mb-3 brand-color">Signature Cakes</h4>
+                    <p class="text-gray-700 text-sm">
+                        Perfect for any celebration, our cakes are moist, tender, and decorated with seasonal ingredients. From rich chocolate fudge to light lemon berry, we craft custom creations tailored to your event.
+                    </p>
+                </article>
+
+
+                <article class="p-6 border border-gray-100 rounded-xl bg-gray-50 hover:shadow-xl transition-shadow duration-300">
+                    <img src="Images/Cookies.jpg" alt="A stack of large, chunky gourmet chocolate chip cookies" class="w-full h-48 object-cover rounded-xl">
+                    <h4 class="text-2xl font-semibold mt-6 mb-3 brand-color">Gourmet Cookies</h4>
+                    <p class="text-gray-700 text-sm">
+                        Our cookies are chewy, crisp, and packed with flavor. Whether you prefer a classic chocolate chip or one of our unique seasonal flavors, they are the perfect bite-sized treat.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section id="contact" class="section-padding py-16 content-card p-6 md:p-10 rounded-xl bg-white shadow-lg">
+            <h2 class="text-5xl font-extrabold mb-8 brand-color">Contact Us & Find Our Store</h2>
+
+            <div class="grid md:grid-cols-2 gap-10">
+
+
+                <div class="p-6 border rounded-xl border-gray-200 bg-gray-50">
+                    <h3 class="text-3xl font-bold mb-4 text-gray-800">Visit us at:</h3>
+
+                    <address class="not-italic text-lg text-gray-700 mb-6 leading-relaxed">
+                        <strong class="font-semibold text-xl brand-color">Bake and Wake</strong><br>
+                        Balangoda<br>
+                        SriLanka<br>
+                        70100
+                    </address>
+
+                    <p class="text-lg mb-2 text-gray-700">
+                        <strong class="brand-color">Email:</strong>
+                        <a href="bake&wake@gmail.com" class="text-blue-700 hover:underline">bake&wake@gmail.com</a>
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        <strong class="brand-color">Phone:</strong>
+                        <a href="tel:+94703132679" class="text-blue-700 hover:underline">+94703132679</a>
+                    </p>
+                </div>
+
+
+                <div class="p-6 border rounded-xl border-gray-200 bg-gray-50">
+                    <h3 class="text-3xl font-bold mb-4 text-gray-800">Location Map</h3>
+                    <img src="Images/Map.jpg" alt="Location map showing the address of Bake and Wake bakery in Espoo, Finland" class="w-full h-64 object-cover rounded-xl shadow-md">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="mt-8 bg-gray-900 p-6 text-center text-white">
+        &copy; 2025 Bake and Wake. Baked with love in Srilanka.
+    </footer>
+
+</body>
+</html>
